@@ -1,3 +1,5 @@
+Creative expression component of Technomoral Essay
+
 # Who Controls the Controller?
 
 *Everyone has choices. Nobody chooses all the conditions under which they make them.*
