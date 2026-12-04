@@ -12,11 +12,8 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "approve": "^0.0.12",
-    "fsevents": "^2.3.3",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "scripts": "^0.1.0"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
